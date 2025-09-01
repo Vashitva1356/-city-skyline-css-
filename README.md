@@ -10,7 +10,7 @@ A visually appealing city skyline created using **HTML5** and **CSS3**. This pro
 - Lightweight and optimized
 
 ## Live Demo
-- **Live Site:** https://<username>.github.io/city-skyline-css/
+- **Live Site:**  https://vashitva1356.github.io/-city-skyline-css-/
 - **Source Code:** https://github.com/Vashitva1356/-city-skyline-css-.git
 
 ## How to Run Locally
